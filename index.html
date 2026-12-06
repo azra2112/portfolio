@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Azra Görür — Industrial Engineering · Business Analytics</title>
+<meta name="description" content="Portfolio of Azra Görür, Industrial Engineering student at Eastern Mediterranean University.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400&family=Homemade+Apple&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVIGATION: edit link labels here -->
+<header class="nav">
+  <a href="#home" class="brand">Azra Görür</a>
+  <nav aria-label="Main">
+    <a href="#home">Home</a><a href="#work">Selected work</a><a href="#about">About</a><a href="#explore">Explore</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="home" class="hero">
+  <!-- IMAGE: change URL for slot "hero" in script.js -->
+  <figure class="img hero-img" data-slot="hero" data-label="Hero photograph · aircraft wing above clouds"></figure>
+  <div class="hero-text">
+    <p class="mono">Issue 01 / Portfolio 2026</p>
+    <h1><span>Curious by nature.</span> <em>Analytical by design.</em></h1>
+    <p class="sub">Industrial engineering · business analytics · strategy</p>
+    <p class="lede">Exploring the intersection of systems, technology, business and creativity.</p>
+  </div>
+  <span class="hand h1a">fig. 1 — altitude &amp; patterns</span>
+  <a class="scroll" href="#work" aria-label="Scroll to selected work"><span></span>scroll</a>
+</section>
+
+<!-- SELECTED WORK -->
+<section id="work" class="work">
+  <div class="sec-head">
+    <h2>Selected <em>work</em></h2>
+    <p class="mono">A collection of projects, research &amp; ideas.</p>
+  </div>
+  <div class="filters" role="group" aria-label="Filter projects">
+    <button class="on" data-f="all">All</button><button data-f="progress">In progress</button><button data-f="planned">Planned</button><button data-f="academic">Academic team</button>
+  </div>
+
+  <!-- ADD A PROJECT: copy one <article class="proj ..."> block. data-status must be progress | planned | academic -->
+  <div class="gallery">
+    <article class="proj p1" data-status="progress">
+      <figure class="img" data-slot="airline" data-label="Runway / aircraft photograph"></figure>
+      <div class="pt">
+        <span class="mono">01 · In progress</span>
+        <h3>Airline operational reliability analysis</h3>
+        <p class="mono">Data analytics / Aviation / Operations</p>
+        <p>An independent data analytics project investigating flight delays, operational disruptions and the factors influencing airline reliability.</p>
+        <button class="more" aria-expanded="false">Project details</button>
+        <div class="detail"><p>Flight performance, delay patterns, cancellation and diversion analysis, operational reliability, data quality. Tools: SQL, Python, Power BI. Aim: data-driven operational recommendations. Findings are not yet available — the project is still in progress.</p></div>
+      </div>
+    </article>
+
+    <article class="proj p2 blush" data-status="academic">
+      <div class="pt">
+        <span class="mono">02 · Academic team project</span>
+        <h3>Stadium solar investment feasibility</h3>
+        <p class="mono">Engineering economics / Finance / Energy</p>
+        <p>An engineering economics study evaluating solar energy investment alternatives for a stadium modernisation scenario.</p>
+        <button class="more" aria-expanded="false">Project details</button>
+        <div class="detail"><p>Investment alternatives, capital expenditure, Net Present Value, Internal Rate of Return, MARR, sensitivity analysis and financial feasibility. Developed as an academic team project.</p></div>
+      </div>
+      <figure class="img" data-slot="solar" data-label="Stadium / solar roof photograph"></figure>
+    </article>
+
+    <article class="proj p3 dark" data-status="planned">
+      <figure class="img" data-slot="manufacturing" data-label="Production line photograph"></figure>
+      <div class="pt">
+        <span class="mono">03 · Planned</span>
+        <h3>Manufacturing process optimization</h3>
+        <p class="mono">Operations research / Manufacturing / Process improvement</p>
+        <p>An upcoming independent project investigating production efficiency, bottleneck identification, capacity utilisation and resource allocation.</p>
+        <button class="more" aria-expanded="false">Project details</button>
+        <div class="detail"><p>Planned scope: production systems, process analysis, bottleneck identification, capacity planning, resource allocation and optimization scenarios. Not started — no results yet.</p></div>
+      </div>
+    </article>
+
+    <article class="proj p4" data-status="planned">
+      <div class="pt">
+        <span class="mono">04 · Planned</span>
+        <h3>Product &amp; business analytics</h3>
+        <p class="mono">Business analytics / Technology / Strategy</p>
+        <p>An upcoming project exploring product performance, customer behaviour, conversion funnels and business decision-making.</p>
+        <button class="more" aria-expanded="false">Project details</button>
+        <div class="detail"><p>Planned scope: customer segmentation, conversion funnel analysis, retention, cohort analysis, product performance, business intelligence and strategic recommendations. Not started — no results yet.</p></div>
+      </div>
+      <figure class="img" data-slot="analytics" data-label="Data interface photograph"></figure>
+    </article>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <div class="collage">
+    <!-- IMAGE: replace with your portrait in script.js (slot "portrait") -->
+    <figure class="polaroid pa"><div class="img" data-slot="portrait" data-label="Your portrait here"></div><figcaption class="hand">me, replace soon</figcaption></figure>
+    <figure class="polaroid pb"><div class="img" data-slot="architecture" data-label="Architecture"></div><figcaption class="hand">lines &amp; light</figcaption></figure>
+    <figure class="polaroid pc"><div class="img" data-slot="books" data-label="Books"></div><figcaption class="hand">reading list</figcaption></figure>
+  </div>
+  <div class="about-text">
+    <p class="mono">Profile / Azra Görür</p>
+    <h2>Hi, I’m Azra.</h2>
+    <h3>Somewhere between <em>systems and creativity.</em></h3>
+    <p>An Industrial Engineering student with a curiosity that extends beyond the classroom.</p>
+    <p>I am interested in understanding how systems work, how people interact with them, and how thoughtful decisions can create better outcomes.</p>
+    <p>My interests span operations, analytics, technology and business strategy, while my curiosity extends into art, architecture, literature, music and cultural history.</p>
+    <p>I enjoy discovering connections between seemingly unrelated subjects and exploring different perspectives.</p>
+  </div>
+</section>
+
+<!-- WHAT I EXPLORE -->
+<section id="explore" class="explore">
+  <h2 class="vert">What I explore</h2>
+  <div class="groups">
+    <div><h3>Analytics</h3><ul><li>Data Analysis</li><li>Excel</li><li>SQL</li><li>Python</li><li>Power BI</li><li>Data Visualization</li></ul></div>
+    <div><h3>Operations</h3><ul><li>Process Analysis</li><li>Production Systems</li><li>Bottleneck Identification</li><li>Optimization</li><li>Capacity Planning</li><li>Continuous Improvement</li></ul></div>
+    <div><h3>Business &amp; Finance</h3><ul><li>Engineering Economics</li><li>Investment Evaluation</li><li>Financial Analysis</li><li>Business Analysis</li><li>Strategic Thinking</li></ul></div>
+    <div><h3>Technology</h3><ul><li>Information Systems</li><li>Digital Tools</li><li>Technology Applications</li><li>Problem Solving</li></ul></div>
+  </div>
+</section>
+
+<!-- ACADEMIC WORK: fill each <dl> when ready -->
+<section id="academic" class="academic">
+  <div class="sec-head">
+    <h2>Academic <em>work</em></h2>
+    <p class="mono">Exploring engineering through different disciplines.</p>
+  </div>
+  <div class="ac-grid">
+    <details><summary>Materials science</summary><div class="img" data-slot="materials" data-label="Material samples / microscopy"></div>
+      <dl><dt>Course</dt><dd>— add —</dd><dt>Assignment</dt><dd>— add —</dd><dt>Objective</dt><dd>— add —</dd><dt>Methodology</dt><dd>— add —</dd><dt>Deliverables</dt><dd>— add files / images —</dd></dl></details>
+    <details><summary>Information technology</summary><div class="img" data-slot="it" data-label="Systems / database diagrams"></div>
+      <dl><dt>Course</dt><dd>— add —</dd><dt>Assignment</dt><dd>— add —</dd><dt>Objective</dt><dd>— add —</dd><dt>Methodology</dt><dd>— add —</dd><dt>Deliverables</dt><dd>— add files / images —</dd></dl></details>
+    <details><summary>Engineering economics</summary><div class="img" data-slot="econ" data-label="Cash flow diagrams"></div>
+      <dl><dt>Course</dt><dd>— add —</dd><dt>Assignment</dt><dd>— add —</dd><dt>Objective</dt><dd>— add —</dd><dt>Methodology</dt><dd>— add —</dd><dt>Deliverables</dt><dd>— add files / images —</dd></dl></details>
+    <details><summary>Ergonomics</summary><div class="img" data-slot="ergo" data-label="Workstation layouts"></div>
+      <dl><dt>Course</dt><dd>— add —</dd><dt>Assignment</dt><dd>— add —</dd><dt>Objective</dt><dd>— add —</dd><dt>Methodology</dt><dd>— add —</dd><dt>Deliverables</dt><dd>— add files / images —</dd></dl></details>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process">
+  <h2>From questions <em>to insights.</em></h2>
+  <ol>
+    <li><b>Discover</b><p>Understand the context, define the problem and identify what matters.</p></li>
+    <li><b>Analyse</b><p>Explore the data, investigate the process and examine the underlying factors.</p></li>
+    <li><b>Develop</b><p>Build models, evaluate alternatives and formulate possible solutions.</p></li>
+    <li><b>Communicate</b><p>Translate findings into clear insights, recommendations and meaningful decisions.</p></li>
+  </ol>
+</section>
+
+<!-- INTERACTIVE LAB -->
+<section id="lab" class="lab">
+  <h2>Think. Explore. <em>Experiment.</em></h2>
+  <p class="intro">A space for exploring systems, testing assumptions and making engineering concepts tangible.</p>
+  <div class="line" aria-label="Production line demonstration">
+    <div class="st" id="s1"><span class="mono">Station 1</span><strong>80</strong><small>units/hour</small></div>
+    <i class="arrow"></i>
+    <div class="st" id="s2"><span class="mono">Station 2</span><strong id="v2">60</strong><small>units/hour</small></div>
+    <i class="arrow"></i>
+    <div class="st" id="s3"><span class="mono">Station 3</span><strong>90</strong><small>units/hour</small></div>
+  </div>
+  <label class="slider">Station 2 capacity
+    <input id="cap2" type="range" min="30" max="120" value="60"></label>
+  <div class="readout">
+    <p>Theoretical line throughput <strong id="thru">60</strong> units/hour</p>
+    <p>Current bottleneck <strong id="bn">Station 2</strong></p>
+    <p id="msg" class="msg"></p>
+  </div>
+  <p class="mono note">Illustrative demonstration data — not real factory data.</p>
+  <a class="cta-link" href="#lab">Enter the interactive lab →</a>
+</section>
+
+<!-- CONTACT: update links below -->
+<section id="contact" class="contact">
+  <h2>Have a project <em>in mind?</em></h2>
+  <p>I’m always interested in meaningful projects, new perspectives and interesting conversations.</p>
+  <a class="btn" href="mailto:azragorur@outlook.com">Let’s connect →</a>
+  <ul class="links">
+    <li><a href="https://www.linkedin.com/in/azragorur" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="mailto:azragorur@outlook.com">azragorur@outlook.com</a></li>
+    <li><a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">GitHub (add username)</a></li>
+    <li><a href="assets/Azra_Gorur_CV.pdf" download>Download CV</a></li>
+  </ul>
+</section>
+</main>
+
+<footer>
+  <span>Azra Görür</span><span>Industrial Engineering · Business Analytics</span><span>© 2026</span>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
